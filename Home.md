@@ -1,3 +1,3 @@
-Welcome to the xyzservices wiki!
+Welcome to the `xyzservices` wiki!
 
 - [Release checklist](Release-checklist)
