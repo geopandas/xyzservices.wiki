@@ -1,6 +1,6 @@
 Before releasing:
 
-* Trigger ` Update leaflet providers/compress JSON` GitHub Action. You can do that manually from Actions tab.
+* Trigger ` Update leaflet providers/compress JSON` GitHub Action. You can do that manually from the Actions tab.
 * Update Changelog
 
 Releasing:
@@ -16,4 +16,3 @@ Packaging:
 
 * update on conda-forge (should be done automatically once the github release is made)
 * PyPI is already done by workflow
-* update docs on readthedocs (trigger any build, to trigger that the new tag / version gets added)
