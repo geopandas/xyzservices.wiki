@@ -1,6 +1,7 @@
 Before releasing:
 
 * Trigger ` Update leaflet providers/compress JSON` GitHub Action. You can do that manually from Actions tab.
+* Update Changelog
 
 Releasing:
 
